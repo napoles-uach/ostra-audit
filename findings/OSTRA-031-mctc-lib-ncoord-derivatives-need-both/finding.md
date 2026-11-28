@@ -11,9 +11,9 @@
 | libraries | mctc-lib |
 | pattern | implicit-api-contract |
 | oracle_class | api-contract |
-| class | API contract, new |
+| class | Unenforced design contract (derivative outputs come as a pair; misuse fails silently) |
 | impact_level | III (Fortran API of mctc-lib and its users in dftd4/simple-dftd3/tblite/multicharge; silent) |
-| status | Reported |
+| status | Reported; closed as not planned (design decision) |
 | report | [mctc-lib#166](https://github.com/grimme-lab/mctc-lib/issues/166) (2026-11-27) |
 
 Verifier (explorer 1, own Fortran program against mctc-lib 71a21af): H2O, erf counting function. dcndr requested
@@ -23,3 +23,16 @@ cut_coordination_number. Explorer 2: same for dcndL and dcndrlist; patch `patche
 
 Explorer's record: `agents/explorer2/exploracion5-contratos-snapshot-2026-11-26/reporte_contratos.md`; inventory of the 56 routines checked (positives and negatives):
 `agents/explorer2/exploracion5-contratos-snapshot-2026-11-26/rutinas_revisadas.csv`.
+
+## Maintainer response (2026-11-28)
+mctc-lib#166 closed as "not planned" by the API designer (awvwgk), about 10 h after filing. Rationale, paraphrased:
+pairing the gradient with the virial (dcndr with dcndL) is a deliberate design decision shared by D3, D4 and tblite,
+since one component alone is not a complete derivative; erroring out on inconsistent arguments would probably be
+better than local buffers. Consequences for OSTRA:
+- The `present(a) .and. present(b)` convention is an intentional ecosystem-wide contract, not a propagated slip.
+  What remains a defect is that the contract is neither documented nor enforced: misuse returns normally with an
+  unwritten intent(out) array (and, with cut > 0, rescaled garbage).
+- "Defect confirmed" was too strong for this finding; maintainer adjudication is the final oracle for contract
+  findings. Re-evaluate 025, 026, 029, 030, 032, 033 under this reading before filing.
+- Possible follow-up (pending human decision): offer a small PR that documents the pairing and returns an error from
+  get_cn when only one derivative is passed, as the maintainer suggested.

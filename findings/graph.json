@@ -596,7 +596,7 @@
       ],
       "impact": 3,
       "impact_level": "III (Fortran API of mctc-lib and its users in dftd4/simple-dftd3/tblite/multicharge; silent)",
-      "status": "Reported",
+      "status": "Reported; closed as not planned (design decision)",
       "reported": false
     },
     {

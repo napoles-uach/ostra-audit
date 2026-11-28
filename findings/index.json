@@ -582,9 +582,9 @@
     "libraries": "mctc-lib",
     "pattern": "implicit-api-contract",
     "oracle_class": "api-contract",
-    "class": "API contract, new",
+    "class": "Unenforced design contract (derivative outputs come as a pair; misuse fails silently)",
     "impact_level": "III (Fortran API of mctc-lib and its users in dftd4/simple-dftd3/tblite/multicharge; silent)",
-    "status": "Reported",
+    "status": "Reported; closed as not planned (design decision)",
     "report": "[mctc-lib#166](https://github.com/grimme-lab/mctc-lib/issues/166) (2026-11-27)",
     "path": "findings/OSTRA-031-mctc-lib-ncoord-derivatives-need-both",
     "slug": "mctc-lib-ncoord-derivatives-need-both"
