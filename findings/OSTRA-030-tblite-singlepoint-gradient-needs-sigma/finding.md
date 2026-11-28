@@ -11,10 +11,10 @@
 | libraries | tblite |
 | pattern | implicit-api-contract |
 | oracle_class | api-contract |
-| class | API contract, new |
+| class | Unenforced design contract (outputs required as a pair; misuse fails silently) |
 | impact_level | III-IV (Fortran API only; the C API, Python and CLI allocate both) |
 | status | Verified (code, by explorer 1) and run (explorer 2); fix tested by explorer 2 |
-| report | Pending |
+| report | Not to be reported (2026-11-28): not to be reported: two-outputs-as-a-pair is a deliberate API design (maintainer, mctc-lib#166) |
 
 `grad = present(gradient) .and. present(sigma)` (same pattern as OSTRA-025 in simple-dftd3). Explorer 2: gradient or
 sigma requested alone is left unwritten (sentinel kept); with CDS solvation the gradient accumulates on uninitialized

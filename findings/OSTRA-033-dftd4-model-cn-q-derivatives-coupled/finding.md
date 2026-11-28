@@ -11,10 +11,10 @@
 | libraries | dftd4 |
 | pattern | implicit-api-contract |
 | oracle_class | api-contract |
-| class | API contract, new |
+| class | Unenforced design contract (outputs required as a pair; misuse fails silently) |
 | impact_level | IV-III (public Fortran model API; not reachable from C/Python/CLI) |
 | status | Verified (code, explorer 1) and run (explorer 2); fix tested by explorer 2 |
-| report | Pending (issue drafted in OSTRA-029/report/ together with 033; target repo dftd4/dftd4) |
+| report | Not to be reported (2026-11-28): not to be reported: two-outputs-as-a-pair is a deliberate API design (maintainer, mctc-lib#166) |
 
 Explorer 2: in weight_references, get_atomic_c6 and get_polarizabilities of both models, asking only for derivatives
 with respect to CN or only with respect to q leaves the requested intent(out) arrays unwritten (12 partial cases).

@@ -11,10 +11,10 @@
 | libraries | simple-dftd3 |
 | pattern | implicit-api-contract |
 | oracle_class | api-contract |
-| class | API contract, new |
+| class | Unenforced design contract (outputs required as a pair; misuse fails silently) |
 | impact_level | IV-III (public Fortran model API only; get_dispersion and C/Python/CLI unaffected) |
 | status | Verified (code, explorer 1) and run (explorer 2); fix tested by explorer 2 |
-| report | Pending |
+| report | Not to be reported (2026-11-28): not to be reported: two-outputs-as-a-pair is a deliberate API design (maintainer, mctc-lib#166) |
 
 gwd2cn is computed inside `if (present(gwdcn))`; second derivatives of C6 likewise. Explorer 2: gwd2cn alone returns
 0 (reference 1.129); get_atomic_c6 leaves d2c6dcn2 / d2c6dcnij unset or crashes (SIGBUS) when second derivatives are
