@@ -14,7 +14,7 @@
 | class | Numerical precision, new |
 | impact_level | II (gCP derivatives for unlike-element pairs; energy impact not re-measured) |
 | status | Partly verified; included as a minor note in the simple-dftd3 issue |
-| report | Pending (issue drafted in OSTRA-019/report/, together with 023 and 025) |
+| report | Pending (draft in OSTRA-019/report/ covers 019 and 023, remove 025 before filing) |
 
 Verifier (mpmath): the 12-term series has relative errors 3.5e-4 to 1.8e-3 at x = 5; the closed-form
 upward recursion has 4e-3 to 0.92 at x = 0.05-0.1 for k = 7-8. The switch uses |za - zb| < 0.1, while x = (zb - za)R/2

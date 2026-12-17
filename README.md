@@ -47,11 +47,13 @@ and run the verification harnesses; every result is checked, and every report re
 3. Before any report, check that it is not already known (issue trackers, changelogs, the original paper).
 4. Prefer collecting and verifying over filing issues one by one; issues are filed once a finding is mature.
 
-## Summary (2026-11-22)
+## Summary (2026-12-17)
 
-26 findings in nine libraries (libxc, libcint, PySCF, multicharge, dftd4, XCFun, simple-dftd3, libecpint, and
-PySCF's XCFun interface). Through OSTRA-017 (2026-11-21):
-12 new defects (one may be outdated preprint parameters, OSTRA-014), 2 known cases rediscovered and quantified,
-1 already fixed upstream before our report, 1 documented limitation, 1 case with no impact. One fix merged upstream (libxc#646), two reports filed
-(pyscf#3669, multicharge#72 comment). OSTRA-018 to OSTRA-026 (2026-11-22, explorer 2 batch 3, independently verified) add
-seven new defects and the confirmed PK09 anomaly. See `findings/INDEX.md`.
+The [index](findings/INDEX.md) tracks 33 findings. Fourteen appear in eight upstream threads.
+Three issues have merged fixes (libxc, PySCF and multicharge). OSTRA contributed independent data
+to the existing multicharge issue. The mctc-lib designer explained the derivative pairing requirement
+and closed that issue as “not planned”. Four issues remain open without comments, including the
+consolidated XCFun report covering seven findings.
+
+See the [17 December follow-up](docs/upstream-2026-12-17.md) for the issue links, maintainer response,
+scope of the fixes and independent checks.

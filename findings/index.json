@@ -70,8 +70,8 @@
     "oracle_class": "api-contract",
     "class": "API contract, new",
     "impact_level": "III (zero inside PySCF; garbage up to 1e256 for direct API users)",
-    "status": "Reported",
-    "report": "Reported: [pyscf#3669](https://github.com/pyscf/pyscf/issues/3669)",
+    "status": "Open without comments (2026-12-17)",
+    "report": "Reported: [pyscf#3669](https://github.com/pyscf/pyscf/issues/3669) (2026-11-21)",
     "path": "findings/OSTRA-004-pyscf-ecp-iprinv-uninitialized",
     "slug": "pyscf-ecp-iprinv-uninitialized"
   },
@@ -89,7 +89,7 @@
     "oracle_class": "invariance",
     "class": "Convergence, known",
     "impact_level": "I for non-reduced cells of compact ionic solids (MgO: 34 % in E_D4, dq = 0.6); III-IV for standard cells (<= 0.05 kJ/mol/f.u.)",
-    "status": "Resolved upstream in multicharge main (aa2daad, PR #81, 2026-11-27; not yet released, dftd4 still bundles the old version)",
+    "status": "Resolved upstream in multicharge (aa2daad, PR #81 merged 2026-11-27, issue closed 2026-12-15)",
     "report": "Commented on known issue: [multicharge#72](https://github.com/grimme-lab/multicharge/issues/72)",
     "build": "primitive q(Mg) | a+2b q(Mg) | a+5b-3c q(Mg) | E_EEQ primitive / a+2b / a+5b-3c (Eh)",
     "path": "findings/OSTRA-005-multicharge-ewald-fixed-images",
@@ -147,7 +147,7 @@
     "oracle_class": "exact-identity, analytic-reference",
     "class": "Memory safety, new",
     "impact_level": "III (SR integrals with l >~ 10; errors up to 3e8, build-dependent)",
-    "status": "Reported (verified independently, attributed, minimal fix verified)",
+    "status": "Open without comments (2026-12-17). Independently verified and attributed. Minimal fix tested",
     "report": "Reported: [libcint#143](https://github.com/sunqm/libcint/issues/143) (2026-11-23)",
     "path": "findings/OSTRA-008-libcint-turnover-point-oob",
     "slug": "libcint-turnover-point-oob"
@@ -223,7 +223,7 @@
     "oracle_class": "independent-implementation",
     "class": "New bug (registration + formula)",
     "impact_level": "III (fails loudly: NaN as registered)",
-    "status": "Reported; Confirmed (level 3): minimal fix matches the publication and libxc to 1e-15",
+    "status": "Open without comments (2026-12-17). Confirmed (level 3). The minimal fix matches the publication and libxc to 1e-15",
     "report": "Reported: [xcfun#170](https://github.com/dftlibs/xcfun/issues/170) (2026-11-27, consolidated issue)",
     "path": "findings/OSTRA-012-xcfun-revtpssx",
     "slug": "xcfun-revtpssx"
@@ -242,7 +242,7 @@
     "oracle_class": "independent-implementation",
     "class": "New bug (formula), silent",
     "impact_level": "I (silent; atomization energies MAD 0.54, max 1.35 kcal/mol, impact study 2026-11-24)",
-    "status": "Reported; Confirmed (level 3): minimal fix matches the publication and libxc to 4e-11",
+    "status": "Open without comments (2026-12-17). Confirmed (level 3). The minimal fix matches the publication and libxc to 4e-11",
     "report": "Reported: [xcfun#170](https://github.com/dftlibs/xcfun/issues/170) (2026-11-27, consolidated issue)",
     "path": "findings/OSTRA-013-xcfun-revtpssc-z2",
     "slug": "xcfun-revtpssc-z2"
@@ -261,7 +261,7 @@
     "oracle_class": "independent-implementation",
     "class": "New bug (parameters) or outdated preprint values",
     "impact_level": "I (silent; atomization energies MAD 0.63, max 1.99 kcal/mol, impact study 2026-11-24)",
-    "status": "Reported; Confirmed (level 3): published values 0.802/0.178; minimal fix matches libxc to 3e-14",
+    "status": "Open without comments (2026-12-17). Confirmed (level 3) with published values 0.802/0.178. The minimal fix matches libxc to 3e-14",
     "report": "Reported: [xcfun#170](https://github.com/dftlibs/xcfun/issues/170) (2026-11-27, consolidated issue)",
     "path": "findings/OSTRA-014-xcfun-r4scanx-damping-params",
     "slug": "xcfun-r4scanx-damping-params"
@@ -280,7 +280,7 @@
     "oracle_class": "independent-implementation, energy-potential-consistency, branch-boundary",
     "class": "Unguarded edge case",
     "impact_level": "III-IV (exact points rarely on molecular grids)",
-    "status": "Reported; Verified",
+    "status": "Open without comments (2026-12-17). Verified",
     "report": "Reported: [xcfun#170](https://github.com/dftlibs/xcfun/issues/170) (2026-11-27, consolidated issue)",
     "path": "findings/OSTRA-015-xcfun-scan-alpha1-s0",
     "slug": "xcfun-scan-alpha1-s0"
@@ -299,7 +299,7 @@
     "oracle_class": "exact-identity, independent-implementation",
     "class": "New bug (formula)",
     "impact_level": "III (spin-polarized kinetic-energy use, e.g. embedding)",
-    "status": "Reported; Confirmed (level 3): exact spin scaling after minimal fix",
+    "status": "Open without comments (2026-12-17). Confirmed (level 3) with exact spin scaling after minimal fix",
     "report": "Reported: [xcfun#170](https://github.com/dftlibs/xcfun/issues/170) (2026-11-27, consolidated issue)",
     "path": "findings/OSTRA-016-xcfun-tfk-spin",
     "slug": "xcfun-tfk-spin"
@@ -318,8 +318,8 @@
     "oracle_class": "api-contract",
     "class": "New bug (crash)",
     "impact_level": "III (loud: process killed, exit 139)",
-    "status": "Reported (verified, attributed, fix tested)",
-    "report": "Reported: [pyscf#3679](https://github.com/pyscf/pyscf/issues/3679) (2026-11-23)",
+    "status": "Resolved upstream (abfa3258, 2026-12-17). Merged adapter verified on PySCF 2.14.0",
+    "report": "Fixed upstream in [PR #3733](https://github.com/pyscf/pyscf/pull/3733) for [pyscf#3679](https://github.com/pyscf/pyscf/issues/3679) (filed 2026-11-23)",
     "path": "findings/OSTRA-017-pyscf-xcfun-vv10-segfault",
     "slug": "pyscf-xcfun-vv10-segfault"
   },
@@ -357,7 +357,7 @@
     "class": "Memory safety / fixed-size table, new",
     "impact_level": "III (heavy elements: Kr/Xe/Rn with MINIS, Fr/Ra/Ac, Z > 94)",
     "status": "Verified (run on released 1.7.0), attributed, fix tested; issue drafted",
-    "report": "Pending (issue drafted in OSTRA-019/report/, together with 023 and 025)",
+    "report": "Pending (draft in OSTRA-019/report/ covers 019 and 023, remove 025 before filing)",
     "path": "findings/OSTRA-019-simple-dftd3-gcp-zeff-table-oob",
     "slug": "simple-dftd3-gcp-zeff-table-oob"
   },
@@ -375,7 +375,7 @@
     "oracle_class": "sanitizer-code-reading",
     "class": "Memory safety, new",
     "impact_level": "II-III (A: only z exactly 16; B: nuclear gradients crash with built-in i-function bases and ECPs with a local channel)",
-    "status": "A verified; B attributed, impact measured, minimal fix verified; extra ASan claims pending",
+    "status": "Open without comments (2026-12-17). Part A verified. Part B attributed, impact measured and minimal fix tested. Other ASan claims pending",
     "report": "Reported: [pyscf#3674](https://github.com/pyscf/pyscf/issues/3674) (2026-11-23)",
     "path": "findings/OSTRA-020-pyscf-ecp-bessel-table-and-cart-cum",
     "slug": "pyscf-ecp-bessel-table-and-cart-cum"
@@ -433,7 +433,7 @@
     "class": "Numerical precision, new",
     "impact_level": "II (gCP derivatives for unlike-element pairs; energy impact not re-measured)",
     "status": "Partly verified; included as a minor note in the simple-dftd3 issue",
-    "report": "Pending (issue drafted in OSTRA-019/report/, together with 023 and 025)",
+    "report": "Pending (draft in OSTRA-019/report/ covers 019 and 023, remove 025 before filing)",
     "path": "findings/OSTRA-023-simple-dftd3-gcp-bk-switch",
     "slug": "simple-dftd3-gcp-bk-switch"
   },
@@ -470,8 +470,8 @@
     "oracle_class": "api-contract",
     "class": "Unenforced design contract (outputs required as a pair; misuse fails silently)",
     "impact_level": "III (C API / Fortran callers requesting gradients without sigma)",
-    "status": "Verified (run), attributed, fix tested; issue drafted",
-    "report": "Not to be reported (2026-11-28): not to be reported: two-outputs-as-a-pair is a deliberate API design (maintainer, mctc-lib#166)",
+    "status": "Behavior reproduced and attributed. Alternative implementation tested. Reporting held after design clarification",
+    "report": "Not to be reported (2026-11-28). OSTRA applied the pairing rationale from [mctc-lib#166](https://github.com/grimme-lab/mctc-lib/issues/166#issuecomment-7237515054)",
     "path": "findings/OSTRA-025-simple-dftd3-gcp-gradient-needs-sigma",
     "slug": "simple-dftd3-gcp-gradient-needs-sigma"
   },
@@ -489,8 +489,8 @@
     "oracle_class": "api-contract",
     "class": "Unenforced design contract (outputs required as a pair; misuse fails silently)",
     "impact_level": "III (callers requesting only Cartesian charge derivatives)",
-    "status": "Verified (run), attributed, fix tested; issue drafted",
-    "report": "Not to be reported (2026-11-28): not to be reported: two-outputs-as-a-pair is a deliberate API design (maintainer, mctc-lib#166)",
+    "status": "Behavior reproduced and attributed. Alternative implementation tested. Reporting held after design clarification",
+    "report": "Not to be reported (2026-11-28). OSTRA applied the pairing rationale from [mctc-lib#166](https://github.com/grimme-lab/mctc-lib/issues/166#issuecomment-7237515054)",
     "path": "findings/OSTRA-026-multicharge-dqdr-intent-out-unwritten",
     "slug": "multicharge-dqdr-intent-out-unwritten"
   },
@@ -508,7 +508,7 @@
     "oracle_class": "independent-implementation, exact-identity",
     "class": "New bug (formula)",
     "impact_level": "III (wrong by orders of magnitude when used; kinetic functional, used in orbital-free DFT and embedding)",
-    "status": "Reported; Verified (blind, explorer 2), attributed, fix tested; ready to report",
+    "status": "Open without comments (2026-12-17). Verified (blind, explorer 2), attributed, fix tested",
     "report": "Reported: [xcfun#170](https://github.com/dftlibs/xcfun/issues/170) (2026-11-27, consolidated issue)",
     "path": "findings/OSTRA-027-xcfun-tw-squared-gradient",
     "slug": "xcfun-tw-squared-gradient"
@@ -527,7 +527,7 @@
     "oracle_class": "independent-implementation, analytic-reference",
     "class": "New bug (parameters and formula)",
     "impact_level": "I-III (I for anyone computing SSB/sPBE correlation with XCFun; usage to be assessed)",
-    "status": "Reported; Verified (blind, explorer 2), attributed, fix tested, checked against the paper; ready to report",
+    "status": "Open without comments (2026-12-17). Verified (blind, explorer 2), attributed, fix tested, checked against the paper",
     "report": "Reported: [xcfun#170](https://github.com/dftlibs/xcfun/issues/170) (2026-11-27, consolidated issue)",
     "path": "findings/OSTRA-028-xcfun-spbec-swapped-constants",
     "slug": "xcfun-spbec-swapped-constants"
@@ -566,7 +566,7 @@
     "class": "Unenforced design contract (outputs required as a pair; misuse fails silently)",
     "impact_level": "III-IV (Fortran API only; the C API, Python and CLI allocate both)",
     "status": "Verified (code, by explorer 1) and run (explorer 2); fix tested by explorer 2",
-    "report": "Not to be reported (2026-11-28): not to be reported: two-outputs-as-a-pair is a deliberate API design (maintainer, mctc-lib#166)",
+    "report": "Not to be reported (2026-11-28). OSTRA applied the pairing rationale from [mctc-lib#166](https://github.com/grimme-lab/mctc-lib/issues/166#issuecomment-7237515054)",
     "path": "findings/OSTRA-030-tblite-singlepoint-gradient-needs-sigma",
     "slug": "tblite-singlepoint-gradient-needs-sigma"
   },
@@ -584,8 +584,8 @@
     "oracle_class": "api-contract",
     "class": "Unenforced design contract (derivative outputs come as a pair; misuse fails silently)",
     "impact_level": "III (Fortran API of mctc-lib and its users in dftd4/simple-dftd3/tblite/multicharge; silent)",
-    "status": "Reported; closed as not planned (design decision)",
-    "report": "[mctc-lib#166](https://github.com/grimme-lab/mctc-lib/issues/166) (2026-11-27)",
+    "status": "Reclassified as an unenforced design contract. Closed as not planned on 2026-11-28",
+    "report": "Reported [mctc-lib#166](https://github.com/grimme-lab/mctc-lib/issues/166) (2026-11-27). [Maintainer response](https://github.com/grimme-lab/mctc-lib/issues/166#issuecomment-7237515054) on 2026-11-28",
     "path": "findings/OSTRA-031-mctc-lib-ncoord-derivatives-need-both",
     "slug": "mctc-lib-ncoord-derivatives-need-both"
   },
@@ -604,7 +604,7 @@
     "class": "Unenforced design contract (outputs required as a pair; misuse fails silently)",
     "impact_level": "IV-III (public Fortran model API only; get_dispersion and C/Python/CLI unaffected)",
     "status": "Verified (code, explorer 1) and run (explorer 2); fix tested by explorer 2",
-    "report": "Not to be reported (2026-11-28): not to be reported: two-outputs-as-a-pair is a deliberate API design (maintainer, mctc-lib#166)",
+    "report": "Not to be reported (2026-11-28). OSTRA applied the pairing rationale from [mctc-lib#166](https://github.com/grimme-lab/mctc-lib/issues/166#issuecomment-7237515054)",
     "path": "findings/OSTRA-032-simple-dftd3-model-second-derivatives",
     "slug": "simple-dftd3-model-second-derivatives"
   },
@@ -623,7 +623,7 @@
     "class": "Unenforced design contract (outputs required as a pair; misuse fails silently)",
     "impact_level": "IV-III (public Fortran model API; not reachable from C/Python/CLI)",
     "status": "Verified (code, explorer 1) and run (explorer 2); fix tested by explorer 2",
-    "report": "Not to be reported (2026-11-28): not to be reported: two-outputs-as-a-pair is a deliberate API design (maintainer, mctc-lib#166)",
+    "report": "Not to be reported (2026-11-28). OSTRA applied the pairing rationale from [mctc-lib#166](https://github.com/grimme-lab/mctc-lib/issues/166#issuecomment-7237515054)",
     "path": "findings/OSTRA-033-dftd4-model-cn-q-derivatives-coupled",
     "slug": "dftd4-model-cn-q-derivatives-coupled"
   }

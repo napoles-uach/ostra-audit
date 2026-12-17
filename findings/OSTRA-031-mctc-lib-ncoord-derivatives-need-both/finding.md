@@ -13,8 +13,8 @@
 | oracle_class | api-contract |
 | class | Unenforced design contract (derivative outputs come as a pair; misuse fails silently) |
 | impact_level | III (Fortran API of mctc-lib and its users in dftd4/simple-dftd3/tblite/multicharge; silent) |
-| status | Reported; closed as not planned (design decision) |
-| report | [mctc-lib#166](https://github.com/grimme-lab/mctc-lib/issues/166) (2026-11-27) |
+| status | Reclassified as an unenforced design contract. Closed as not planned on 2026-11-28 |
+| report | Reported [mctc-lib#166](https://github.com/grimme-lab/mctc-lib/issues/166) (2026-11-27). [Maintainer response](https://github.com/grimme-lab/mctc-lib/issues/166#issuecomment-7237515054) on 2026-11-28 |
 
 Verifier (explorer 1, own Fortran program against mctc-lib 71a21af): H2O, erf counting function. dcndr requested
 alone: left at the sentinel 999 (error 1e3); with cut = 1.5 the unset values are rescaled to 444-654 by

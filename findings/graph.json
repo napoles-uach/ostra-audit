@@ -70,7 +70,7 @@
       ],
       "impact": 3,
       "impact_level": "III (zero inside PySCF; garbage up to 1e256 for direct API users)",
-      "status": "Reported",
+      "status": "Open without comments (2026-12-17)",
       "reported": true
     },
     {
@@ -90,7 +90,7 @@
       ],
       "impact": 1,
       "impact_level": "I for non-reduced cells of compact ionic solids (MgO: 34 % in E_D4, dq = 0.6); III-IV for standard cells (<= 0.05 kJ/mol/f.u.)",
-      "status": "Resolved upstream in multicharge main (aa2daad, PR #81, 2026-11-27; not yet released, dftd4 still bundles the old version)",
+      "status": "Resolved upstream in multicharge (aa2daad, PR #81 merged 2026-11-27, issue closed 2026-12-15)",
       "reported": true
     },
     {
@@ -146,7 +146,7 @@
       ],
       "impact": 3,
       "impact_level": "III (SR integrals with l >~ 10; errors up to 3e8, build-dependent)",
-      "status": "Reported (verified independently, attributed, minimal fix verified)",
+      "status": "Open without comments (2026-12-17). Independently verified and attributed. Minimal fix tested",
       "reported": true
     },
     {
@@ -226,7 +226,7 @@
       ],
       "impact": 3,
       "impact_level": "III (fails loudly: NaN as registered)",
-      "status": "Reported; Confirmed (level 3): minimal fix matches the publication and libxc to 1e-15",
+      "status": "Open without comments (2026-12-17). Confirmed (level 3). The minimal fix matches the publication and libxc to 1e-15",
       "reported": true
     },
     {
@@ -245,7 +245,7 @@
       ],
       "impact": 1,
       "impact_level": "I (silent; atomization energies MAD 0.54, max 1.35 kcal/mol, impact study 2026-11-24)",
-      "status": "Reported; Confirmed (level 3): minimal fix matches the publication and libxc to 4e-11",
+      "status": "Open without comments (2026-12-17). Confirmed (level 3). The minimal fix matches the publication and libxc to 4e-11",
       "reported": true
     },
     {
@@ -264,7 +264,7 @@
       ],
       "impact": 1,
       "impact_level": "I (silent; atomization energies MAD 0.63, max 1.99 kcal/mol, impact study 2026-11-24)",
-      "status": "Reported; Confirmed (level 3): published values 0.802/0.178; minimal fix matches libxc to 3e-14",
+      "status": "Open without comments (2026-12-17). Confirmed (level 3) with published values 0.802/0.178. The minimal fix matches libxc to 3e-14",
       "reported": true
     },
     {
@@ -285,7 +285,7 @@
       ],
       "impact": 3,
       "impact_level": "III-IV (exact points rarely on molecular grids)",
-      "status": "Reported; Verified",
+      "status": "Open without comments (2026-12-17). Verified",
       "reported": true
     },
     {
@@ -305,7 +305,7 @@
       ],
       "impact": 3,
       "impact_level": "III (spin-polarized kinetic-energy use, e.g. embedding)",
-      "status": "Reported; Confirmed (level 3): exact spin scaling after minimal fix",
+      "status": "Open without comments (2026-12-17). Confirmed (level 3) with exact spin scaling after minimal fix",
       "reported": true
     },
     {
@@ -324,7 +324,7 @@
       ],
       "impact": 3,
       "impact_level": "III (loud: process killed, exit 139)",
-      "status": "Reported (verified, attributed, fix tested)",
+      "status": "Resolved upstream (abfa3258, 2026-12-17). Merged adapter verified on PySCF 2.14.0",
       "reported": true
     },
     {
@@ -380,7 +380,7 @@
       ],
       "impact": 2,
       "impact_level": "II-III (A: only z exactly 16; B: nuclear gradients crash with built-in i-function bases and ECPs with a local channel)",
-      "status": "A verified; B attributed, impact measured, minimal fix verified; extra ASan claims pending",
+      "status": "Open without comments (2026-12-17). Part A verified. Part B attributed, impact measured and minimal fix tested. Other ASan claims pending",
       "reported": true
     },
     {
@@ -480,7 +480,7 @@
       ],
       "impact": 3,
       "impact_level": "III (C API / Fortran callers requesting gradients without sigma)",
-      "status": "Verified (run), attributed, fix tested; issue drafted",
+      "status": "Behavior reproduced and attributed. Alternative implementation tested. Reporting held after design clarification",
       "reported": false
     },
     {
@@ -499,7 +499,7 @@
       ],
       "impact": 3,
       "impact_level": "III (callers requesting only Cartesian charge derivatives)",
-      "status": "Verified (run), attributed, fix tested; issue drafted",
+      "status": "Behavior reproduced and attributed. Alternative implementation tested. Reporting held after design clarification",
       "reported": false
     },
     {
@@ -519,7 +519,7 @@
       ],
       "impact": 3,
       "impact_level": "III (wrong by orders of magnitude when used; kinetic functional, used in orbital-free DFT and embedding)",
-      "status": "Reported; Verified (blind, explorer 2), attributed, fix tested; ready to report",
+      "status": "Open without comments (2026-12-17). Verified (blind, explorer 2), attributed, fix tested",
       "reported": true
     },
     {
@@ -539,7 +539,7 @@
       ],
       "impact": 1,
       "impact_level": "I-III (I for anyone computing SSB/sPBE correlation with XCFun; usage to be assessed)",
-      "status": "Reported; Verified (blind, explorer 2), attributed, fix tested, checked against the paper; ready to report",
+      "status": "Open without comments (2026-12-17). Verified (blind, explorer 2), attributed, fix tested, checked against the paper",
       "reported": true
     },
     {
@@ -596,8 +596,8 @@
       ],
       "impact": 3,
       "impact_level": "III (Fortran API of mctc-lib and its users in dftd4/simple-dftd3/tblite/multicharge; silent)",
-      "status": "Reported; closed as not planned (design decision)",
-      "reported": false
+      "status": "Reclassified as an unenforced design contract. Closed as not planned on 2026-11-28",
+      "reported": true
     },
     {
       "id": "OSTRA-032",

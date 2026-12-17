@@ -13,7 +13,7 @@
 | oracle_class | exact-identity, analytic-reference |
 | class | Memory safety, new |
 | impact_level | III (SR integrals with l >~ 10; errors up to 3e8, build-dependent) |
-| status | Reported (verified independently, attributed, minimal fix verified) |
+| status | Open without comments (2026-12-17). Independently verified and attributed. Minimal fix tested |
 | report | Reported: [libcint#143](https://github.com/sunqm/libcint/issues/143) (2026-11-23) |
 
 MXRYSROOTS = 32 lets the Rys code request m up to 2*nroots (Schmidt fallback) or 2*nroots-1 (SR Jacobi moments),

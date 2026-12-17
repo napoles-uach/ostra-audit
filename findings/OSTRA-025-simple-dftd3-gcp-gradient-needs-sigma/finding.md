@@ -13,8 +13,8 @@
 | oracle_class | api-contract |
 | class | Unenforced design contract (outputs required as a pair; misuse fails silently) |
 | impact_level | III (C API / Fortran callers requesting gradients without sigma) |
-| status | Verified (run), attributed, fix tested; issue drafted |
-| report | Not to be reported (2026-11-28): not to be reported: two-outputs-as-a-pair is a deliberate API design (maintainer, mctc-lib#166) |
+| status | Behavior reproduced and attributed. Alternative implementation tested. Reporting held after design clarification |
+| report | Not to be reported (2026-11-28). OSTRA applied the pairing rationale from [mctc-lib#166](https://github.com/grimme-lab/mctc-lib/issues/166#issuecomment-7237515054) |
 
 With sigma absent (C API with NULL sigma: the unallocated Fortran array is passed as absent), grad is false
 and only energies are computed; the gradient stays at zero without a warning. The dispersion routine uses

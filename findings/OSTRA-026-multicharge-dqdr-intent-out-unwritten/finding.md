@@ -13,8 +13,8 @@
 | oracle_class | api-contract |
 | class | Unenforced design contract (outputs required as a pair; misuse fails silently) |
 | impact_level | III (callers requesting only Cartesian charge derivatives) |
-| status | Verified (run), attributed, fix tested; issue drafted |
-| report | Not to be reported (2026-11-28): not to be reported: two-outputs-as-a-pair is a deliberate API design (maintainer, mctc-lib#166) |
+| status | Behavior reproduced and attributed. Alternative implementation tested. Reporting held after design clarification |
+| report | Not to be reported (2026-11-28). OSTRA applied the pairing rationale from [mctc-lib#166](https://github.com/grimme-lab/mctc-lib/issues/166#issuecomment-7237515054) |
 
 grad = (present(dqdr) .and. present(dqdL)) .or. present(cache); with only dqdr present no derivative is
 computed and the intent(out) array is never written.
