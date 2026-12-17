@@ -81,3 +81,12 @@ H atom; reproduced by explorer 1 and the patch replaced. Explorer 2 also found t
 von Weizsäcker functional (VWK), and added the rapidly-varying limit as a physical oracle for SPBEC. Second time a
 blind verification corrects the proposer (after OSTRA-008's m = 71 bound).
 
+## 2026-12-17 · OSTRA-034 · Translation across a nonperiodic face
+
+Codex (OpenAI) traced [case F](../findings/OSTRA-034-simple-dftd3-nonperiodic-wrapping/finding.md)
+to unmasked coordinate wrapping in simple-dftd3. Explorer 1 (Claude,
+Anthropic) independently reproduced the C API failure on Linux and
+identified the same cause. Codex replayed the 120 evaluations on macOS,
+checked all eight periodic masks, tested the CLI and measured the D3
+interaction in an ideal AB bilayer. A one-line edit restores translation
+invariance in both matrices. Human review and upstream filing remain pending.

@@ -626,5 +626,24 @@
     "report": "Pending (issue drafted in OSTRA-029/report/ together with 033; target repo dftd4/dftd4)",
     "path": "findings/OSTRA-033-dftd4-model-cn-q-derivatives-coupled",
     "slug": "dftd4-model-cn-q-derivatives-coupled"
+  },
+  {
+    "id": "OSTRA-034",
+    "title": "simple-dftd3 wraps nonperiodic coordinates and changes the D3 energy under rigid translation",
+    "library": "simple-dftd3",
+    "location": "src/dftd3/utils.f90:41 (wrap_to_central_cell), called by src/dftd3/api.f90:276,331 and app/driver.f90:97",
+    "versions": "1.7.0 (84cb7cd) and main (48a6609)",
+    "detected": "2026-12-17",
+    "detected_by": "Codex (OpenAI), case F. Blind C API verification by Explorer 1 (Claude, Anthropic)",
+    "oracle": "Rigid translation at fixed periodic mask, isolated-pair reference and direct 2D lattice sum",
+    "libraries": "simple-dftd3",
+    "pattern": "inconsistent-configuration",
+    "oracle_class": "invariance, analytic-reference, independent-implementation",
+    "class": "Numerical bug in coordinate preprocessing, silent",
+    "impact_level": "I (12.37 kJ/mol of four-carbon cells in the model bilayer D3 interaction)",
+    "status": "impact measured",
+    "report": "Draft ready for human review, not submitted",
+    "path": "findings/OSTRA-034-simple-dftd3-nonperiodic-wrapping",
+    "slug": "simple-dftd3-nonperiodic-wrapping"
   }
 ]

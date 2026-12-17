@@ -636,6 +636,27 @@
       "impact_level": "IV-III (public Fortran model API; not reachable from C/Python/CLI)",
       "status": "Verified (code, explorer 1) and run (explorer 2); fix tested by explorer 2",
       "reported": false
+    },
+    {
+      "id": "OSTRA-034",
+      "num": "034",
+      "title": "simple-dftd3 wraps nonperiodic coordinates and changes the D3 energy under rigid translation",
+      "path": "findings/OSTRA-034-simple-dftd3-nonperiodic-wrapping",
+      "libraries": [
+        "simple-dftd3"
+      ],
+      "patterns": [
+        "inconsistent-configuration"
+      ],
+      "oracles": [
+        "invariance",
+        "analytic-reference",
+        "independent-implementation"
+      ],
+      "impact": 1,
+      "impact_level": "I (12.37 kJ/mol of four-carbon cells in the model bilayer D3 interaction)",
+      "status": "impact measured",
+      "reported": false
     }
   ],
   "libraries": [
