@@ -14,7 +14,7 @@
 | class | Numerical bug in coordinate preprocessing, silent |
 | impact_level | I (12.37 kJ/mol of four-carbon cells in the model bilayer D3 interaction) |
 | status | impact measured |
-| report | Draft ready for human review, not submitted |
+| report | Pending (human review approved 2026-12-17, awaiting submission) |
 
 [Review checklist](report/README.md) · [Proposed issue](report/issue.md) · [Run the tests](repro/README.md) ·
 [Environment](environment.txt) · [Literature review](literature.md) ·
@@ -179,7 +179,8 @@ A [macOS replay](evidence/pairs/replay.csv) matched all 120 original
 energies and reduced discrepancies against the isolated pair from 22
 to zero after the edit. These are evaluations of a different pair,
 separate from the 72 translation comparisons above. Codex tested the
-patch, CLI and bilayer. Human review remains pending.
+patch, CLI and bilayer. A human reviewer approved the report on 2026-12-17.
+[Upstream filing](report/README.md) remains pending.
 
 ## Corrections
 

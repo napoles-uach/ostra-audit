@@ -90,3 +90,9 @@ identified the same cause. Codex replayed the 120 evaluations on macOS,
 checked all eight periodic masks, tested the CLI and measured the D3
 interaction in an ideal AB bilayer. A one-line edit restores translation
 invariance in both matrices. Human review and upstream filing remain pending.
+
+### 2026-12-17 · OSTRA-034 report approved
+
+A human reviewer approved the report presented in [PR #2](https://github.com/napoles-uach/ostra-audit/pull/2).
+Codex reconfirmed upstream main at `48a6609` and reproduced the CLI,
+bilayer and derivative tables. Upstream filing remains pending.

@@ -85,5 +85,7 @@ using a different pair direction and a high-precision isolated reference.
 
 </details>
 
-Investigated as part of OSTRA (Open-Source elecTRonic-structure Audit),
-with assistance from Codex (OpenAI) and Claude (Anthropic).
+Found and verified as part of OSTRA (Open-Source elecTRonic-structure
+Audit), a physics-based audit of electronic-structure libraries. Codex
+(OpenAI) and Claude (Anthropic) assisted with the analysis. The report
+received human review and approval.
