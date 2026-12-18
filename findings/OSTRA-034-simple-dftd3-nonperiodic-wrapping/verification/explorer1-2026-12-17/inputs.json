@@ -1,0 +1,112 @@
+{
+ "units": "bohr",
+ "Z": [
+  6,
+  6
+ ],
+ "d_CC": 2.9,
+ "bond_unit_vector": [
+  0.3333333333333333,
+  0.6666666666666666,
+  0.6666666666666666
+ ],
+ "pair_centred_at_origin": [
+  [
+   -0.4833333333333333,
+   -0.9666666666666666,
+   -0.9666666666666666
+  ],
+  [
+   0.4833333333333333,
+   0.9666666666666666,
+   0.9666666666666666
+  ]
+ ],
+ "cell": "cubic, lattice rows = 120 * identity (also 50, 30, 12 in the follow-up)",
+ "masks": {
+  "TTF": [
+   1,
+   1,
+   0
+  ],
+  "TFT": [
+   1,
+   0,
+   1
+  ],
+  "FTT": [
+   0,
+   1,
+   1
+  ],
+  "TFF": [
+   1,
+   0,
+   0
+  ],
+  "FFF": [
+   0,
+   0,
+   0
+  ],
+  "TTT": [
+   1,
+   1,
+   1
+  ]
+ },
+ "centres": {
+  "origin (straddles 0 on all axes)": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "+5,+5,+5 (inside cell)": [
+   5.0,
+   5.0,
+   5.0
+  ],
+  "-5,-5,-5 (negative octant)": [
+   -5.0,
+   -5.0,
+   -5.0
+  ],
+  "60,60,60 (cell centre)": [
+   60.0,
+   60.0,
+   60.0
+  ],
+  "0.3,60,60 (straddles x=0 only)": [
+   0.3,
+   60.0,
+   60.0
+  ],
+  "60,0.3,60 (straddles y=0 only)": [
+   60.0,
+   0.3,
+   60.0
+  ],
+  "60,60,0.3 (straddles z=0 only)": [
+   60.0,
+   60.0,
+   0.3
+  ],
+  "60,60,120 (straddles z=L)": [
+   60.0,
+   60.0,
+   120.0
+  ],
+  "60,60,-60 (z in previous cell)": [
+   60.0,
+   60.0,
+   -60.0
+  ],
+  "-200,350,-470 (far away)": [
+   -200.0,
+   350.0,
+   -470.0
+  ]
+ },
+ "update_path": "structure created with the pair centred at (60,60,60), then dftd3_update_structure to the target coordinates (lattice passed; also once with NULL)",
+ "method": "PBE0, rational damping (BJ), atm = false (two-body only), default real-space cutoffs (disp2 60, disp3 40, cn 40)"
+}
