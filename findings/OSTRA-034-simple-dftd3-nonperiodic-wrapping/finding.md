@@ -13,10 +13,10 @@
 | oracle_class | invariance, analytic-reference, independent-implementation |
 | class | Numerical bug in coordinate preprocessing, silent |
 | impact_level | I (12.37 kJ/mol of four-carbon cells in the model bilayer D3 interaction) |
-| status | impact measured |
-| report | Pending (human review approved 2026-12-17, awaiting submission) |
+| status | reported |
+| report | Reported: [dftd3/simple-dftd3#255](https://github.com/dftd3/simple-dftd3/issues/255) (2026-12-18) |
 
-[Review checklist](report/README.md) · [Proposed issue](report/issue.md) · [Run the tests](repro/README.md) ·
+[Filing record](report/README.md) · [Submitted text](report/issue.md) · [Run the tests](repro/README.md) ·
 [Environment](environment.txt) · [Literature review](literature.md) ·
 [Independent verification](verification/explorer1-2026-12-17/result.md)
 
@@ -180,7 +180,7 @@ energies and reduced discrepancies against the isolated pair from 22
 to zero after the edit. These are evaluations of a different pair,
 separate from the 72 translation comparisons above. Codex tested the
 patch, CLI and bilayer. A human reviewer approved the report on 2026-12-17.
-[Upstream filing](report/README.md) remains pending.
+The [filing record](report/README.md) links to [dftd3/simple-dftd3#255](https://github.com/dftd3/simple-dftd3/issues/255).
 
 ## Corrections
 

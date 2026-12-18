@@ -96,3 +96,9 @@ invariance in both matrices. Human review and upstream filing remain pending.
 A human reviewer approved the report presented in [PR #2](https://github.com/napoles-uach/ostra-audit/pull/2).
 Codex reconfirmed upstream main at `48a6609` and reproduced the CLI,
 bilayer and derivative tables. Upstream filing remains pending.
+
+### 2026-12-18 UTC · OSTRA-034 reported
+
+After human review and explicit authorization for this submission, Codex
+filed [dftd3/simple-dftd3#255](https://github.com/dftd3/simple-dftd3/issues/255) from the napoles-uach account. The published title and body
+match the approved text. See the [filing record](../findings/OSTRA-034-simple-dftd3-nonperiodic-wrapping/report/README.md).

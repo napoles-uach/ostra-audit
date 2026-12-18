@@ -1,6 +1,6 @@
-# OSTRA-034 · Approved report, pending submission
+# OSTRA-034 · Reported to simple-dftd3
 
-[Read the proposed issue](issue.md) · [Run the example](../repro/README.md) ·
+[dftd3/simple-dftd3#255](https://github.com/dftd3/simple-dftd3/issues/255) · [Submitted text](issue.md) · [Run the example](../repro/README.md) ·
 [Inspect the fix](wrap.patch) · [Inspect the C regression](regression.patch)
 
 **Approved on 2026-12-17.** The report covers the CLI and C API
@@ -27,14 +27,12 @@ bilayer and derivative checks produced byte-identical tables.
 The [literature review](../literature.md#search-record-and-limits)
 documents the limits of the priority search.
 
-## Filing checklist
+## Filing record
 
-- [ ] Confirm the human rerun of the [two XYZ inputs](../repro/README.md#quick-comparison)
-      against the [CLI table](../evidence/impact/cli.csv). The automated
-      rerun above is recorded separately.
-- [ ] If time has elapsed, check for changes or duplicate reports again.
-- [ ] From a human account, preview the [approved text](issue.md) in
-      [simple-dftd3](https://github.com/dftd3/simple-dftd3/issues/new).
-      Use its first heading as the title and the remaining Markdown as the body.
-- [ ] After filing, add the public URL and date to the [finding](../finding.md)
-      and regenerate both indexes per [REPORTING.md](../../../REPORTING.md).
+GitHub recorded [dftd3/simple-dftd3#255](https://github.com/dftd3/simple-dftd3/issues/255) on 2026-12-18 at 02:56 UTC
+(2026-12-17 at 20:56 in Chihuahua). The reviewer explicitly authorized
+Codex to submit this report through the napoles-uach account as an
+exception to the usual [filing procedure](../../../REPORTING.md).
+The published title and body match the [approved text](issue.md).
+The rerun documented above was performed by Codex. A separate manual
+rerun was not recorded.

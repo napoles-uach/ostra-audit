@@ -8,7 +8,7 @@ prescription or documented input restriction that justifies doing so in
 the tested C API and CLI. The evidence supports reporting a coordinate
 handling defect in simple-dftd3. Priority and maintainer intent remain open.
 
-[Report](finding.md) · [Proposed issue](report/issue.md) · [BibTeX](references.bib) ·
+[Report](finding.md) · [Submitted text](report/issue.md) · [BibTeX](references.bib) ·
 [Crossref queries and responses](crossref.json)
 
 ## Scientific basis
