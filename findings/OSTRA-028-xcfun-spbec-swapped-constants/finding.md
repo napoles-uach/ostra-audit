@@ -13,7 +13,7 @@
 | oracle_class | independent-implementation, analytic-reference |
 | class | New bug (parameters and formula) |
 | impact_level | I-III (I for anyone computing SSB/sPBE correlation with XCFun; usage to be assessed) |
-| status | Reported; Verified (blind, explorer 2), attributed, fix tested, checked against the paper; ready to report |
+| status | Open without comments (2026-12-17). Verified (blind, explorer 2), attributed, fix tested, checked against the paper |
 | report | Reported: [xcfun#170](https://github.com/dftlibs/xcfun/issues/170) (2026-11-27, consolidated issue) |
 
 ## Observation

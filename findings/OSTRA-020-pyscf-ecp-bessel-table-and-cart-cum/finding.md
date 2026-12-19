@@ -13,7 +13,7 @@
 | oracle_class | sanitizer-code-reading |
 | class | Memory safety, new |
 | impact_level | II-III (A: only z exactly 16; B: nuclear gradients crash with built-in i-function bases and ECPs with a local channel) |
-| status | A verified; B attributed, impact measured, minimal fix verified; extra ASan claims pending |
+| status | Open without comments (2026-12-17). Part A verified. Part B attributed, impact measured and minimal fix tested. Other ASan claims pending |
 | report | Reported: [pyscf#3674](https://github.com/pyscf/pyscf/issues/3674) (2026-11-23) |
 
 A. ECPsph_ine_opt uses `z > 16` to leave the [0,16) tables; floor(16.0/(16/400)) = 400, one row past the

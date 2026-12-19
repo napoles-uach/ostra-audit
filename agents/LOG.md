@@ -81,3 +81,10 @@ H atom; reproduced by explorer 1 and the patch replaced. Explorer 2 also found t
 von Weizsäcker functional (VWK), and added the rapidly-varying limit as a physical oracle for SPBEC. Second time a
 blind verification corrects the proposer (after OSTRA-008's m = 71 bound).
 
+
+## 2026-12-17 — Upstream follow-up
+
+Codex checked [eight issue threads](../docs/upstream-2026-12-17.md) and their linked changes. Three
+fixes merged, one design decision was explained and four threads had no comments. For OSTRA-017,
+Codex ran the original H₂ reproducer with the merged adapter on PySCF 2.14.0 and checked the supported
+VV10 route against libxc. The PR's 12-test result is upstream evidence. No human rerun is recorded here.

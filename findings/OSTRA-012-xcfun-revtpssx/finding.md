@@ -13,7 +13,7 @@
 | oracle_class | independent-implementation |
 | class | New bug (registration + formula) |
 | impact_level | III (fails loudly: NaN as registered) |
-| status | Reported; Confirmed (level 3): minimal fix matches the publication and libxc to 1e-15 |
+| status | Open without comments (2026-12-17). Confirmed (level 3). The minimal fix matches the publication and libxc to 1e-15 |
 | report | Reported: [xcfun#170](https://github.com/dftlibs/xcfun/issues/170) (2026-11-27, consolidated issue) |
 
 (a) flags lack XC_KINETIC, so PySCF types it as GGA and it returns NaN on all test points; (b) denominator

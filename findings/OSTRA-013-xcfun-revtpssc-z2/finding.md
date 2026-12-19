@@ -13,7 +13,7 @@
 | oracle_class | independent-implementation |
 | class | New bug (formula), silent |
 | impact_level | I (silent; atomization energies MAD 0.54, max 1.35 kcal/mol, impact study 2026-11-24) |
-| status | Reported; Confirmed (level 3): minimal fix matches the publication and libxc to 4e-11 |
+| status | Open without comments (2026-12-17). Confirmed (level 3). The minimal fix matches the publication and libxc to 4e-11 |
 | report | Reported: [xcfun#170](https://github.com/dftlibs/xcfun/issues/170) (2026-11-27, consolidated issue) |
 
 `revtpssc_eps.hpp` uses `pow2(...)` where `tpssc_eps.hpp` (same formula, same d = 2.8) uses `pow3(...)`.

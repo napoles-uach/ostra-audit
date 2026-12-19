@@ -14,7 +14,7 @@
 | class | API contract, new |
 | impact_level | III (C API and Fortran callers; Python and CLI always pass both; loud: segfault) |
 | status | Verified (run on released 4.3.1 by explorer 1), attributed; fix tested by explorer 2 |
-| report | Pending (issue drafted in OSTRA-029/report/ together with 033; target repo dftd4/dftd4) |
+| report | Pending; rescoped 2026-11-28 to the C API asymmetry only (report/issue_dftd4_capi.md, target dftd4/dftd4) |
 
 Explorer 2: SIGBUS in Fortran with only gradient or only sigma; ASan BUS WRITE in the C API with gradient = NULL,
 sigma != NULL. Verifier (explorer 1, independent script with the released Python package calling the C function
