@@ -88,3 +88,25 @@ Codex checked [eight issue threads](../docs/upstream-2026-12-17.md) and their li
 fixes merged, one design decision was explained and four threads had no comments. For OSTRA-017,
 Codex ran the original H₂ reproducer with the merged adapter on PySCF 2.14.0 and checked the supported
 VV10 route against libxc. The PR's 12-test result is upstream evidence. No human rerun is recorded here.
+
+## 2026-12-17 · OSTRA-034 · Translation across a nonperiodic face
+
+Codex (OpenAI) traced [case F](../findings/OSTRA-034-simple-dftd3-nonperiodic-wrapping/finding.md)
+to unmasked coordinate wrapping in simple-dftd3. Explorer 1 (Claude,
+Anthropic) independently reproduced the C API failure on Linux and
+identified the same cause. Codex replayed the 120 evaluations on macOS,
+checked all eight periodic masks, tested the CLI and measured the D3
+interaction in an ideal AB bilayer. A one-line edit restores translation
+invariance in both matrices. Human review and upstream filing remain pending.
+
+### 2026-12-17 · OSTRA-034 report approved
+
+A human reviewer approved the report presented in [PR #2](https://github.com/napoles-uach/ostra-audit/pull/2).
+Codex reconfirmed upstream main at `48a6609` and reproduced the CLI,
+bilayer and derivative tables. Upstream filing remains pending.
+
+### 2026-12-18 UTC · OSTRA-034 reported
+
+After human review and explicit authorization for this submission, Codex
+filed [dftd3/simple-dftd3#255](https://github.com/dftd3/simple-dftd3/issues/255) from the napoles-uach account. The published title and body
+match the approved text. See the [filing record](../findings/OSTRA-034-simple-dftd3-nonperiodic-wrapping/report/README.md).

@@ -1,0 +1,70 @@
+diff --git a/test/api/api-test.c b/test/api/api-test.c
+--- a/test/api/api-test.c
++++ b/test/api/api-test.c
+@@ -1053,11 +1053,66 @@
+    return 1;
+ }
+
++static int
++test_nonperiodic_translation (void)
++{
++   int const num[2] = {6, 6};
++   bool const periodic[3] = {true, true, false};
++   double const lattice[9] = {100,0,0, 0,100,0, 0,0,100};
++   double const centered[6] = {50,50,47.5, 50,50,52.5};
++   double const crossing[6] = {50,50,-2.5, 50,50,2.5};
++   double energy[3] = {0}, grad[3][6] = {{0}}, sigma[3][9] = {{0}};
++   dftd3_error error = dftd3_new_error();
++   dftd3_structure mol = NULL;
++   dftd3_model disp = NULL;
++   dftd3_param param = dftd3_load_rational_damping(error, "pbe0", false);
++   int stat = 1;
++   if (dftd3_check_error(error)) goto cleanup;
++
++   /* Reference, then translate along nonperiodic z by update and by creation. */
++   for (int i = 0; i < 3; ++i) {
++      if (i == 1) {
++         dftd3_update_structure(error, mol, crossing, NULL);
++         if (dftd3_check_error(error)) goto cleanup;
++      } else {
++         mol = dftd3_new_structure(error, 2, num, i ? crossing : centered,
++                                   lattice, periodic);
++         if (dftd3_check_error(error)) goto cleanup;
++         disp = dftd3_new_d3_model(error, mol);
++         if (dftd3_check_error(error)) goto cleanup;
++      }
++      dftd3_get_dispersion(error, mol, disp, param, &energy[i], grad[i], sigma[i]);
++      if (dftd3_check_error(error)) goto cleanup;
++      if (i == 1) {
++         dftd3_delete(disp);
++         dftd3_delete(mol);
++      }
++   }
++   if (!(energy[0] < -1.0e-4)) goto cleanup;
++   for (int i = 1; i < 3; ++i) {
++      if (!(fabs(energy[i] - energy[0]) < 1.0e-12)) goto cleanup;
++      for (int j = 0; j < 6; ++j) {
++         if (!(fabs(grad[i][j] - grad[0][j]) < 1.0e-12)) goto cleanup;
++      }
++   }
++   stat = 0;
++cleanup:
++   if (dftd3_check_error(error)) show_error(error);
++   if (stat) printf("Nonperiodic translation failed: %.16g %.16g %.16g\n",
++                    energy[0], energy[1], energy[2]);
++   dftd3_delete(disp);
++   dftd3_delete(mol);
++   dftd3_delete(param);
++   dftd3_delete(error);
++   return stat;
++}
++
+ int
+ main (void)
+ {
+    int stat = 0;
+    stat += test_version();
++   stat += test_nonperiodic_translation();
+    stat += test_uninitialized_error();
+    stat += test_uninitialized_structure();
+    stat += test_uninitialized_model();

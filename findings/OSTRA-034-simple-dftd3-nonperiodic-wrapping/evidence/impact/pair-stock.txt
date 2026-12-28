@@ -1,0 +1,4 @@
+path E_Eh g1z_Eh_per_bohr g2z_Eh_per_bohr
+centered -0.00059867405754712873 -6.8166587592737038e-05 6.8166587592737038e-05
+update 0 0 0
+new 0 0 0

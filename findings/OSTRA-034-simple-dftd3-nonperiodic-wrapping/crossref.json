@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-17",
+  "queries": [
+    {
+      "url": "https://api.crossref.org/works?filter=doi:10.1063%2F1.3382344,doi:10.1002%2Fjcc.21759,doi:10.1002%2Fjcc.23037,doi:10.1103%2FPhysRevB.93.144304&select=DOI",
+      "response": {
+        "status": "ok",
+        "message-type": "work-list",
+        "message-version": "1.0.0",
+        "message": {
+          "facets": {},
+          "total-results": 4,
+          "items": [
+            {
+              "DOI": "10.1002/jcc.23037"
+            },
+            {
+              "DOI": "10.1002/jcc.21759"
+            },
+            {
+              "DOI": "10.1063/1.3382344"
+            },
+            {
+              "DOI": "10.1103/physrevb.93.144304"
+            }
+          ],
+          "items-per-page": 20,
+          "query": {
+            "start-index": 0,
+            "search-terms": null
+          }
+        }
+      }
+    },
+    {
+      "url": "https://api.crossref.org/works?filter=doi:10.1063%2F1.3382344,doi:10.1002%2Fjcc.21759,doi:10.1002%2Fjcc.23037,doi:10.1103%2FPhysRevB.93.144304,has-update:true&select=DOI",
+      "response": {
+        "status": "ok",
+        "message-type": "work-list",
+        "message-version": "1.0.0",
+        "message": {
+          "facets": {},
+          "total-results": 0,
+          "items": [],
+          "items-per-page": 20,
+          "query": {
+            "start-index": 0,
+            "search-terms": null
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+Date of audit: 2026-12-17
+Library: simple-dftd3
+1.7.0: 84cb7cddd8d6669c4ecd59b06d53e0d373656239
+main at audit: 48a6609a863b9e3a2a75a4a4fd4dde89926a930e
+The main tree was reconstructed from the release archive and the subsequent
+commit. Git blob checks covered changed files, utility, CLI and API test sources.
+
+Codex reproduction
+macOS 26.7.3 arm64, Apple clang 21.0, GNU Fortran 16.2.0, Meson 1.12.1
+Python 3.13.3, NumPy 2.5.5, mpmath 1.4.1 (optional isolated-pair check)
+OMP_NUM_THREADS=1, C probes -std=c11 -O2
+Meson release, -Ddefault_library=static -Dapi=true -Dopenmp=false
+-Dpython=false --wrap-mode=nodownload, Ninja. See repro/run.sh.
+Local subprojects
+  mctc-lib 0.7.0  aec7f40ccf1b0dceb9156ae6dc6667fd61206916
+  mstore          6a166125738dd2f0edd62afd22c3479d7b8efbeb
+  toml-f          51a26158c6d52bbc59cb482bdd13f00d7fd032a3
+  test-drive      791484a79a24cbc00be6f74e53c6e030cb75efe2
+
+evidence/impact: clean static builds, same output on main and 1.7.0.
+evidence/pairs: main release static archive from the dual-library build,
+GNU Fortran -O2 for the separate utility objects. The original archive
+is used unchanged for stock and replay-stock. See repro/matrix.sh.
+
+Explorer 1 (Claude) blind C API test
+Linux x86_64, GNU Fortran 13.3.0, Meson 1.12.1, unpatched 1.7.0.
+See verification/explorer1-2026-12-17/REPORT.md for exact flags and scope.
