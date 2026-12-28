@@ -14,7 +14,7 @@
 | class | Memory safety / fixed-size table, new |
 | impact_level | III (heavy elements: Kr/Xe/Rn with MINIS, Fr/Ra/Ac, Z > 94) |
 | status | Verified (run on released 1.7.0), attributed, fix tested; issue drafted |
-| report | Pending (issue drafted in OSTRA-019/report/, together with 023 and 025) |
+| report | Pending (draft in OSTRA-019/report/ covers 019 and 023, remove 025 before filing) |
 
 effective_atomic_number maps 72:89 to Z - 50 (Fr/Ra/Ac -> 37-39) and leaves Z > 94 unchanged, while the
 emission/basis tables have 36 entries (emiss_hf_minis has 35, so Kr/Xe/Rn -> 36 is already out of range). No element

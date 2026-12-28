@@ -13,7 +13,7 @@
 | oracle_class | independent-implementation, exact-identity |
 | class | New bug (formula) |
 | impact_level | III (wrong by orders of magnitude when used; kinetic functional, used in orbital-free DFT and embedding) |
-| status | Reported; Verified (blind, explorer 2), attributed, fix tested; ready to report |
+| status | Open without comments (2026-12-17). Verified (blind, explorer 2), attributed, fix tested |
 | report | Reported: [xcfun#170](https://github.com/dftlibs/xcfun/issues/170) (2026-11-27, consolidated issue) |
 
 ## Observation

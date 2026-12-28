@@ -1,0 +1,15 @@
+diff --git a/src/dftd4/api.f90 b/src/dftd4/api.f90
+index 27d06b7..523f0e2 100644
+--- a/src/dftd4/api.f90
++++ b/src/dftd4/api.f90
+@@ -738,6 +738,10 @@ subroutine get_dispersion_api(verror, vmol, vdisp, vparam, &
+    else if (has_grad) then
+       allocate(sigma(3,3))
+    end if
++   ! Same for the gradient when only sigma is requested
++   if (has_sigma .and. .not.has_grad) then
++      allocate(gradient(3, mol%ptr%nat))
++   end if
+ 
+    ! Evaluate energy, gradient (optional), and sigma (optional) analytically
+    call get_dispersion(mol%ptr, disp%ptr, param%ptr, disp%cutoff, &

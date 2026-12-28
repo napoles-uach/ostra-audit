@@ -1,0 +1,9 @@
+Darwin arm64 3.13.3
+PySCF 2.14.0 NumPy 2.5.5 XCFun 2.1.1
+libxc 7.0.0
+xcfun.py Git blob 1c3bec7c9fcb1878396a6b610dc2104169b65c1e
+wb97m_v NotImplementedError wb97m_v contains a VV10 functional. The semilocal part of VV10 functionals is not available in the XCFun backend. Use the libxc backend, or a semilocal xc with mf.nlc.
+b97m_v NotImplementedError b97m_v contains a VV10 functional. The semilocal part of VV10 functionals is not available in the XCFun backend. Use the libxc backend, or a semilocal xc with mf.nlc.
+merged_xcfun B3LYP + mf.nlc VV10 -1.156271664552092 Eh
+pyscf.dft.libxc B3LYP + mf.nlc VV10 -1.156271664552070 Eh
+PASS. Absolute energy difference (Eh) 2.2648549702353193e-14

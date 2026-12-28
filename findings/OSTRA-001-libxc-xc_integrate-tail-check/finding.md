@@ -26,3 +26,8 @@ still carries mass far from the interval midpoint. Fix (adopted upstream):
 
 ## Verification
 Integrals checked against closed forms (int 2K0 -> pi; int 2tK0 = 2(1 - R K1(R))); fix verified on devel after merge.
+
+## Upstream follow-up (2026-12-17)
+
+[GitLab #646](https://gitlab.com/libxc/libxc/-/work_items/646) records the merged [!883](https://gitlab.com/libxc/libxc/-/merge_requests/883)
+and the [closing commit a19650f3](https://gitlab.com/libxc/libxc/-/commit/a19650f346bcb64a8d3d640bfa86714bf3f4106a).

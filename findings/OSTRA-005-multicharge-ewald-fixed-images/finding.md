@@ -13,7 +13,7 @@
 | oracle_class | invariance |
 | class | Convergence, known |
 | impact_level | I for non-reduced cells of compact ionic solids (MgO: 34 % in E_D4, dq = 0.6); III-IV for standard cells (<= 0.05 kJ/mol/f.u.) |
-| status | Resolved upstream in multicharge main (aa2daad, PR #81, 2026-11-27; not yet released, dftd4 still bundles the old version) |
+| status | Resolved upstream in multicharge (aa2daad, PR #81 merged 2026-11-27, issue closed 2026-12-15) |
 | report | Commented on known issue: [multicharge#72](https://github.com/grimme-lab/multicharge/issues/72) |
 
 Coordination numbers are invariant (1e-15); the discrepancy comes from the charge model. LLL lattice reduction
@@ -45,3 +45,11 @@ The primitive cell itself was off by 0.004 e before the fix. Residual exposure: 
 the earlier multicharge until they update the subproject. OSTRA-026 patch re-applied on aa2daad: applies cleanly
 (offset only), meson test 50 OK, 0 Fail.
 
+
+## Issue closure (2026-12-15)
+
+[Issue #72](https://github.com/grimme-lab/multicharge/issues/72) closed on 15 December, after
+[PR #81](https://github.com/grimme-lab/multicharge/pull/81) merged on 27 November.
+OSTRA [contributed the NaCl test](https://github.com/grimme-lab/multicharge/issues/72#issuecomment-7065595856)
+to an existing discussion. The X23 charge errors of 1.4e-3 before and 1.1e-13 after come from the PR.
+The MgO comparison above is OSTRA's independent check.

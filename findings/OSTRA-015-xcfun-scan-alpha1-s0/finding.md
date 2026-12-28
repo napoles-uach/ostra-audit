@@ -13,7 +13,7 @@
 | oracle_class | independent-implementation, energy-potential-consistency, branch-boundary |
 | class | Unguarded edge case |
 | impact_level | III-IV (exact points rarely on molecular grids) |
-| status | Reported; Verified |
+| status | Open without comments (2026-12-17). Verified |
 | report | Reported: [xcfun#170](https://github.com/dftlibs/xcfun/issues/170) (2026-11-27, consolidated issue) |
 
 At alpha = 1 exactly: SCANX exc = +inf, SCANC exc = -inf, v_sigma NaN (libxc finite). At s = 0, alpha = 1.2:
